@@ -5,7 +5,7 @@ chosen space with CSS hue arcs, ΔE (OKLab and CIEDE2000), WCAG luminance, contr
 the palette ink picker. Zero dependencies, no string parsing, no I/O, no CLI,
 `#![forbid(unsafe_code)]`.
 
-Version 0.1.0. GitHub (`signaes/color-gamut`) is the source of truth; consumers pin a tag.
+Version 0.1.1. GitHub (`signaes/color-gamut`) is the source of truth; consumers pin a tag.
 
 ## Conventions
 

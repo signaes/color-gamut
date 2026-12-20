@@ -1,6 +1,6 @@
 [package]
 name = "color-gamut"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 rust-version = "1.99.1"
 description = "Pure f64 colour math: sRGB, XYZ, Lab, OKLab, HSL/HWB, mixing, delta E and WCAG contrast."
@@ -9,5 +9,6 @@ license = "MIT"
 repository = "https://github.com/signaes/color-gamut"
 keywords = ["color", "oklab", "lab", "wcag", "ciede2000"]
 categories = ["graphics", "science"]
+exclude = [".githooks", "principles.lock", "trailchart"]
 
 [dependencies]
