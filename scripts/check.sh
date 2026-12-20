@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Gate for color-space: formatting, lints (warnings are errors), tests.
+# Gate for color-gamut: formatting, lints (warnings are errors), tests.
 set -euo pipefail
 
 repo_root=$(cd "$(dirname "$0")/.." && pwd)

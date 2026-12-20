@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "color-space"
+name = "color-gamut"
 version = "0.1.0"

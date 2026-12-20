@@ -1,11 +1,11 @@
-# color-space
+# color-gamut
 
 Pure `f64` colour math: sRGB ↔ linear ↔ XYZ ↔ Lab/LCh ↔ OKLab/OKLCH, HSL/HWB, mixing in a
 chosen space with CSS hue arcs, ΔE (OKLab and CIEDE2000), WCAG luminance, contrast ratio and
 the palette ink picker. Zero dependencies, no string parsing, no I/O, no CLI,
 `#![forbid(unsafe_code)]`.
 
-Version 0.1.0. Forgejo (`Quiescente/color-space`) is the source of truth; consumers pin a tag.
+Version 0.1.0. GitHub (`signaes/color-gamut`) is the source of truth; consumers pin a tag.
 
 ## Conventions
 
@@ -85,7 +85,7 @@ or the palette is empty, `preferred` is returned. This is design_bridge's rule w
 `BTreeMap<String, String>` replaced by `&[Srgb]` (ties there followed key order).
 
 ```rust
-use color_space::{BODY, Hsl, MixSpace, HueMethod, OKLab, Srgb, contrast_ratio, ink, mix};
+use color_gamut::{BODY, Hsl, MixSpace, HueMethod, OKLab, Srgb, contrast_ratio, ink, mix};
 
 let red = Srgb { r: 1.0, g: 0.0, b: 0.0 };
 let oklab = OKLab::from(red);

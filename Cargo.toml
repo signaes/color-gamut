@@ -1,12 +1,12 @@
 [package]
-name = "color-space"
+name = "color-gamut"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99.1"
 description = "Pure f64 colour math: sRGB, XYZ, Lab, OKLab, HSL/HWB, mixing, delta E and WCAG contrast."
 authors = ["Thiago Oliveira <thiago@quiescente.com>"]
 license = "MIT"
-repository = "https://forgejo.quiescente.com/Quiescente/color-space"
+repository = "https://github.com/signaes/color-gamut"
 keywords = ["color", "oklab", "lab", "wcag", "ciede2000"]
 categories = ["graphics", "science"]
 

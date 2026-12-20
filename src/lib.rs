@@ -18,7 +18,7 @@
 //! `mrk-css/src/css/values/color.rs`; see `README.md` for the provenance table.
 //!
 //! ```
-//! use color_space::{BODY, Hsl, HueMethod, MixSpace, OKLab, Srgb, contrast_ratio, ink, mix};
+//! use color_gamut::{BODY, Hsl, HueMethod, MixSpace, OKLab, Srgb, contrast_ratio, ink, mix};
 //!
 //! let red = Srgb { r: 1.0, g: 0.0, b: 0.0 };
 //! let blue = Srgb { r: 0.0, g: 0.0, b: 1.0 };
